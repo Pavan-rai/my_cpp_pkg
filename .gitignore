@@ -1,0 +1,16 @@
+# ROS 2 build files
+build/
+install/
+log/
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.swp
+*.tmp
+
+# Python cache
+__pycache__/
+*.pyc
